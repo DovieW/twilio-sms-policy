@@ -3,79 +3,63 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Dov Weinstock’s private coding assistant</title>
+  <title>Dov Weinstock's Private AI Assistant</title>
   <style>
-    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 40px; line-height: 1.45; max-width: 900px; }
-    a { text-decoration: none; }
-    .card { border: 1px solid #ddd; border-radius: 12px; padding: 18px; margin: 14px 0; }
-    code { background: #f6f6f6; padding: 2px 6px; border-radius: 6px; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 32px; line-height: 1.45; max-width: 980px; color: #1f2933; }
+    a { color: #075985; }
+    .card { border: 1px solid #d7dee8; border-radius: 12px; padding: 18px; margin: 14px 0; background: #fff; }
+    .consent { border: 2px solid #0f766e; background: #f0fdfa; }
+    .message { background: #f8fafc; border-left: 4px solid #0f766e; padding: 12px 14px; border-radius: 8px; }
+    code { background: #eef2f7; padding: 2px 6px; border-radius: 6px; }
   </style>
 </head>
 <body>
-  <h1>Dov Weinstock’s private coding assistant</h1>
+  <h1>Dov Weinstock's Private AI Assistant</h1>
 
-  <div class="card">
+  <section class="card consent" id="sms-opt-in">
+    <h2>SMS/MMS Opt-In</h2>
     <p>
-      Dov Weinstock operates Dov Weinstock’s private coding assistant, a private, low-volume
-      SMS/MMS coding assistant for explicitly authorized users. Sarcastes is the assistant’s nickname.
+      Text START to +1 (276) 597-1825 to subscribe to recurring user-requested SMS/MMS messages from Dov Weinstock's Private AI Assistant, including AI-assistant replies, reminders, task updates, and summaries.
     </p>
     <p>
-      Opting in is voluntary. Users receive user-requested conversational coding-assistant replies
-      and task updates.
+      Message frequency varies. Message and data rates may apply. Reply HELP for help or STOP to opt out.
+    </p>
+    <p>
+      Terms: https://doview.github.io/twilio-sms-policy/terms.html<br />
+      Privacy: https://doview.github.io/twilio-sms-policy/privacy.html
+    </p>
+    <p>
+      Opting in is voluntary. Only personally known, explicitly authorized and allowlisted users may use this program.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Program</h2>
+    <p>
+      Dov Weinstock operates Dov Weinstock's Private AI Assistant, a private, low-volume SMS/MMS AI assistant for personally known, explicitly authorized and allowlisted users.
     </p>
     <ul>
       <li><a href="https://doview.github.io/twilio-sms-policy/privacy.html">Privacy Policy</a></li>
-      <li><a href="https://doview.github.io/twilio-sms-policy/terms.html">Terms & Conditions</a></li>
+      <li><a href="https://doview.github.io/twilio-sms-policy/terms.html">Terms &amp; Conditions</a></li>
     </ul>
-  </div>
+  </section>
 
-  <div class="card">
-    <h2>Opt-in instructions</h2>
-    <p>To opt in, text <code>START</code> to <strong>+1 (276) 597-1825</strong>.</p>
-    <p>
-      After texting START, you will receive a confirmation message from Dov Weinstock’s private coding assistant
-      confirming that you are subscribed.
-    </p>
-  </div>
-
-  <div class="card">
-    <h2>Program disclosures</h2>
-    <ul>
-      <li>Message frequency varies based on your usage.</li>
-      <li>Message and data rates may apply.</li>
-      <li>Reply <code>STOP</code> to opt out at any time.</li>
-      <li>Reply <code>HELP</code> for help.</li>
-      <li>Only explicitly authorized and allowlisted phone numbers may use this SMS assistant.</li>
-    </ul>
-  </div>
-
-  <div class="card">
+  <section class="card">
     <h2>Expected keyword behavior</h2>
     <h3>START</h3>
-    <p>
-      Dov Weinstock’s private coding assistant: You're opted in to low-volume SMS/MMS replies for a private coding assistant.
-      Msg frequency varies. Msg&amp;data rates may apply. Reply HELP for help or STOP to opt out.
+    <p class="message">
+      Dov Weinstock's Private AI Assistant: Opted in for recurring user-requested SMS/MMS AI replies. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help; STOP to opt out. Terms: https://doview.github.io/twilio-sms-policy/terms.html Privacy: https://doview.github.io/twilio-sms-policy/privacy.html
     </p>
     <h3>HELP</h3>
-    <p>
-      Dov Weinstock’s private coding assistant: Help: this is a private coding-assistant SMS/MMS program.
-      Contact dovieweinstock@gmail.com. Reply STOP to opt out.
+    <p class="message">
+      Dov Weinstock's Private AI Assistant: For help, contact dovieweinstock@gmail.com. Reply STOP to opt out. Msg &amp; data rates may apply.
     </p>
     <h3>STOP</h3>
-    <p>You are unsubscribed from Dov Weinstock’s private coding assistant and will receive no further messages.</p>
-  </div>
-
-  <div class="card">
-    <h2>Sample messages</h2>
-    <p>
-      Dov Weinstock’s private coding assistant: Received your coding request. I’ll reply with a concise update.
-      Reply STOP to opt out or HELP for help.
+    <p class="message">
+      You are unsubscribed from Dov Weinstock's Private AI Assistant and will receive no further messages. Reply START to resubscribe.
     </p>
-    <p>
-      Dov Weinstock’s private coding assistant: Your requested coding task has been updated. Reply STOP to opt out or HELP for help.
-    </p>
-  </div>
+  </section>
 
-  <p><em>Last updated:</em> 2026-07-12</p>
+  <p><em>Last updated:</em> July 12, 2026</p>
 </body>
 </html>
